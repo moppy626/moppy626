@@ -2,9 +2,9 @@
   "version": 1,
   "character": "cactus",
   "since": "2026-11-13",
-  "maxExp": 15,
+  "maxExp": 16,
   "privateCommits": {
-    "count": 217,
+    "count": 206,
     "reading": "all",
     "userId": "U_kgDOC7aevQ"
   }
